@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Umar Hayat — Full Stack Developer, AI Automation &amp; Secure Web Systems</title>
+  <meta name="description" content="Portfolio of Umar Hayat — Full Stack Web Developer with 4+ years of experience building scalable web applications, AI automation pipelines, and secure business websites." />
+  <meta name="theme-color" content="#023047" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Roboto+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Tech & AI Motion Graphics Layer -->
+  <canvas id="neural-canvas" aria-hidden="true"></canvas>
+  <svg class="bg-circuit-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="bgTraceCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#219EBC" stop-opacity="0" />
+        <stop offset="50%" stop-color="#8ECAE6" stop-opacity="0.58" />
+        <stop offset="100%" stop-color="#219EBC" stop-opacity="0" />
+      </linearGradient>
+      <linearGradient id="bgTraceEmerald" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFB703" stop-opacity="0" />
+        <stop offset="50%" stop-color="#FB8500" stop-opacity="0.48" />
+        <stop offset="100%" stop-color="#8ECAE6" stop-opacity="0" />
+      </linearGradient>
+    </defs>
+
+    <!-- Static faint PCB / AI Bus Lines -->
+    <g stroke="rgba(142, 202, 230, 0.1)" stroke-width="1.2">
+      <path d="M-40 160 H 220 L 280 220 H 540 L 600 160 H 920" />
+      <path d="M1480 240 H 1180 L 1110 310 H 860 L 790 240 H 520" />
+      <path d="M-40 680 H 190 L 260 610 H 610 L 670 670 H 980" />
+      <path d="M1480 740 H 1190 L 1120 670 H 840" />
+      <path d="M180 -20 V 210 L 240 270 V 540" />
+      <path d="M1260 -20 V 290 L 1200 350 V 780" />
+    </g>
+
+    <!-- Animated Glowing Signal Traces -->
+    <path class="bg-trace trace-1" d="M-40 160 H 220 L 280 220 H 540 L 600 160 H 920" stroke="url(#bgTraceCyan)" stroke-width="2" stroke-linecap="round" />
+    <path class="bg-trace trace-2" d="M1480 240 H 1180 L 1110 310 H 860 L 790 240 H 520" stroke="url(#bgTraceCyan)" stroke-width="2" stroke-linecap="round" />
+    <path class="bg-trace trace-3" d="M-40 680 H 190 L 260 610 H 610 L 670 670 H 980" stroke="url(#bgTraceEmerald)" stroke-width="2" stroke-linecap="round" />
+    <path class="bg-trace trace-4" d="M1260 -20 V 290 L 1200 350 V 780" stroke="url(#bgTraceEmerald)" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Circuit Junction Nodes -->
+    <g fill="#8ECAE6" fill-opacity="0.42">
+      <circle cx="220" cy="160" r="3.5" />
+      <circle cx="540" cy="220" r="3.5" />
+      <circle cx="1110" cy="310" r="3.5" />
+      <circle cx="260" cy="610" r="3.5" />
+      <circle cx="1200" cy="350" r="3.5" />
+    </g>
+
+    <!-- Rotating AI Core Rings in Deep Background -->
+    <g class="bg-hud-rings" opacity="0.25">
+      <circle cx="1160" cy="460" r="210" stroke="#8ECAE6" stroke-width="1" stroke-dasharray="6 10" class="bg-spin-cw" />
+      <circle cx="1160" cy="460" r="165" stroke="#219EBC" stroke-width="1" stroke-dasharray="14 8 3 8" class="bg-spin-ccw" />
+      <circle cx="260" cy="380" r="150" stroke="#FFB703" stroke-width="1" stroke-dasharray="4 12" class="bg-spin-ccw" />
+    </g>
+  </svg>
+  <div class="ai-scan-beam" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-3" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Header / Navbar -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand" aria-label="Umar Hayat Home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="2" y="2" width="32" height="32" rx="9" stroke="url(#brandGrad)" stroke-width="2" />
+            <path d="M10 12V19.5C10 22.5376 12.4624 25 15.5 25C18.5376 25 21 22.5376 21 19.5V12" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M21 18.5H26M26 12V25" stroke="url(#brandGrad)" stroke-width="2.2" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="2" y1="2" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8ECAE6"/>
+                <stop offset="0.52" stop-color="#219EBC"/>
+                <stop offset="1" stop-color="#FFB703"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Umar Hayat</strong>
+          <small>Full Stack &amp; AI</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#architecture" class="nav-link">Tech &amp; AI Lab</a>
+        <a href="#work" class="nav-link">Selected Work</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm magnetic">
+          <span>Book a Build</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#services" class="mobile-link">01. Services</a>
+      <a href="#architecture" class="mobile-link">02. Tech &amp; AI Lab</a>
+      <a href="#work" class="mobile-link">03. Selected Work</a>
+      <a href="#process" class="mobile-link">04. Process</a>
+      <a href="#contact" class="mobile-link">05. Start a Project</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <span class="status-pill"><span class="pulse-dot"></span> Available for 2026/2027 Builds</span>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge reveal" data-delay="0">
+            <span class="pulse-dot"></span>
+            <span>Available for Projects</span>
+            <span class="divider-dot">•</span>
+            <span class="mono">4+ Years Experience</span>
+          </div>
+
+          <h1 class="hero-title reveal" data-delay="80">
+            Engineering
+            <span class="kinetic-wrap">
+              <span class="gradient-text kinetic-word" id="kinetic-word">Scalable Web Apps</span>
+            </span>
+            <br />
+            with AI &amp; Zero-Trust Security.
+          </h1>
+
+          <p class="hero-subtitle reveal" data-delay="160">
+            I’m <strong>Umar Hayat</strong>, a Full Stack Web Developer with over <strong>4 years of hands-on experience</strong> crafting high-performance web applications, intelligent <strong>AI automation systems</strong>, and <strong>secure business websites</strong> engineered to convert and scale.
+          </p>
+
+          <div class="hero-cta reveal" data-delay="240">
+            <a href="#contact" class="btn btn-primary btn-lg magnetic">
+              <span>Start Your Project</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#work" class="btn btn-glass btn-lg">
+              <span>Explore Case Studies</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics reveal" data-delay="320">
+            <div class="metric-item">
+              <div class="metric-value"><span class="counter" data-target="4">0</span>+</div>
+              <div class="metric-label">Years Full-Stack Exp.</div>
+            </div>
+            <div class="metric-sep"></div>
+            <div class="metric-item">
+              <div class="metric-value"><span class="counter" data-target="45">0</span>+</div>
+              <div class="metric-label">Production Deployments</div>
+            </div>
+            <div class="metric-sep"></div>
+            <div class="metric-item">
+              <div class="metric-value"><span class="counter" data-target="99">0</span>.9%</div>
+              <div class="metric-label">Security &amp; Uptime Focus</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Motion Graphic System Visualizer -->
+        <div class="hero-visual reveal" data-delay="180">
+          <div class="hud-card tilt-card" id="hero-hud">
+            <div class="hud-header">
+              <div class="hud-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="hud-title mono">umar-hayat://system-architecture</div>
+              <div class="hud-status mono"><span class="pulse-dot"></span> LIVE PIPELINE</div>
+            </div>
+
+            <div class="hud-canvas-wrap">
+              <!-- Animated SVG Motion Architecture Diagram -->
+              <svg class="pipeline-svg" viewBox="0 0 460 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated Full Stack, Security, and AI Automation Pipeline">
+                <defs>
+                  <linearGradient id="pipeCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#219EBC" stop-opacity="0.25" />
+                    <stop offset="50%" stop-color="#8ECAE6" stop-opacity="1" />
+                    <stop offset="100%" stop-color="#219EBC" stop-opacity="0.35" />
+                  </linearGradient>
+                  <linearGradient id="pipeEmerald" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FFB703" stop-opacity="0.3" />
+                    <stop offset="100%" stop-color="#FB8500" stop-opacity="0.95" />
+                  </linearGradient>
+                  <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+                    <feGaussianBlur stdDeviation="4" result="blur"/>
+                    <feMerge>
+                      <feMergeNode in="blur"/>
+                      <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                  </filter>
+                </defs>
+
+                <!-- Orbit Rings -->
+                <circle cx="230" cy="140" r="108" stroke="rgba(142,202,230,0.18)" stroke-dasharray="4 6" class="spin-slow" />
+                <circle cx="230" cy="140" r="74" stroke="rgba(255,183,3,0.24)" stroke-dasharray="8 6" class="spin-reverse" />
+
+                <!-- Signal Paths -->
+                <path id="path-client-sec" d="M84 78 C 145 78, 155 140, 230 140" stroke="rgba(142,202,230,0.28)" stroke-width="2" />
+                <path id="path-client-ai" d="M84 202 C 145 202, 155 140, 230 140" stroke="rgba(33,158,188,0.28)" stroke-width="2" />
+                <path id="path-core-db" d="M230 140 C 300 140, 315 78, 376 78" stroke="rgba(255,183,3,0.28)" stroke-width="2" />
+                <path id="path-core-ai" d="M230 140 C 300 140, 315 202, 376 202" stroke="rgba(251,133,0,0.28)" stroke-width="2" />
+
+                <!-- Flowing Motion Pulses -->
+                <path d="M84 78 C 145 78, 155 140, 230 140" stroke="url(#pipeCyan)" stroke-width="2.5" stroke-linecap="round" class="flow-dash" />
+                <path d="M84 202 C 145 202, 155 140, 230 140" stroke="url(#pipeCyan)" stroke-width="2.5" stroke-linecap="round" class="flow-dash delay-1" />
+                <path d="M230 140 C 300 140, 315 78, 376 78" stroke="url(#pipeEmerald)" stroke-width="2.5" stroke-linecap="round" class="flow-dash delay-2" />
+                <path d="M230 140 C 300 140, 315 202, 376 202" stroke="url(#pipeEmerald)" stroke-width="2.5" stroke-linecap="round" class="flow-dash delay-3" />
+
+                <!-- Animated Signal Dots -->
+                <circle r="4" fill="#8ECAE6" filter="url(#glowSoft)">
+                  <animateMotion dur="2.8s" repeatCount="indefinite" path="M84 78 C 145 78, 155 140, 230 140" />
+                </circle>
+                <circle r="4" fill="#219EBC" filter="url(#glowSoft)">
+                  <animateMotion dur="3.2s" begin="0.8s" repeatCount="indefinite" path="M84 202 C 145 202, 155 140, 230 140" />
+                </circle>
+                <circle r="4" fill="#FFB703" filter="url(#glowSoft)">
+                  <animateMotion dur="2.6s" begin="0.4s" repeatCount="indefinite" path="M230 140 C 300 140, 315 78, 376 78" />
+                </circle>
+                <circle r="4" fill="#FB8500" filter="url(#glowSoft)">
+                  <animateMotion dur="3s" begin="1.2s" repeatCount="indefinite" path="M230 140 C 300 140, 315 202, 376 202" />
+                </circle>
+
+                <!-- Node: Frontend / Business UI -->
+                <g class="svg-node" transform="translate(26, 48)">
+                  <rect width="104" height="58" rx="12" fill="#023047" stroke="rgba(142,202,230,0.5)" />
+                  <text x="14" y="24" fill="#8ECAE6" font-family="JetBrains Mono, monospace" font-size="10">01 / CLIENT</text>
+                  <text x="14" y="42" fill="#F8FAFC" font-family="Roboto Condensed, sans-serif" font-size="12.5" font-weight="600">Web &amp; UI/UX</text>
+                </g>
+
+                <!-- Node: API & Webhooks -->
+                <g class="svg-node" transform="translate(26, 174)">
+                  <rect width="104" height="58" rx="12" fill="#023047" stroke="rgba(33,158,188,0.55)" />
+                  <text x="14" y="24" fill="#219EBC" font-family="JetBrains Mono, monospace" font-size="10">02 / STREAM</text>
+                  <text x="14" y="42" fill="#F8FAFC" font-family="Roboto Condensed, sans-serif" font-size="12.5" font-weight="600">REST / GraphQL</text>
+                </g>
+
+                <!-- Core Node: Security + Full Stack Core -->
+                <g class="svg-node-core" transform="translate(178, 94)">
+                  <rect width="104" height="92" rx="18" fill="#012436" stroke="url(#pipeCyan)" stroke-width="1.8" />
+                  <circle cx="52" cy="34" r="14" fill="rgba(255,183,3,0.14)" stroke="#FFB703" stroke-width="1.5" />
+                  <path d="M47 34L50.5 37.5L57.5 30.5" stroke="#FFB703" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <text x="52" y="64" text-anchor="middle" fill="#F8FAFC" font-family="Roboto Condensed, sans-serif" font-size="12" font-weight="700">ZERO-TRUST</text>
+                  <text x="52" y="79" text-anchor="middle" fill="#8ECAE6" font-family="JetBrains Mono, monospace" font-size="9.5">CORE ENGINE</text>
+                </g>
+
+                <!-- Node: Secure Cloud & DB -->
+                <g class="svg-node" transform="translate(330, 48)">
+                  <rect width="104" height="58" rx="12" fill="#023047" stroke="rgba(255,183,3,0.5)" />
+                  <text x="14" y="24" fill="#FFB703" font-family="JetBrains Mono, monospace" font-size="10">03 / VAULT</text>
+                  <text x="14" y="42" fill="#F8FAFC" font-family="Roboto Condensed, sans-serif" font-size="12.5" font-weight="600">Hardened DB</text>
+                </g>
+
+                <!-- Node: AI Automation -->
+                <g class="svg-node" transform="translate(330, 174)">
+                  <rect width="104" height="58" rx="12" fill="#023047" stroke="rgba(251,133,0,0.55)" />
+                  <text x="14" y="24" fill="#FB8500" font-family="JetBrains Mono, monospace" font-size="10">04 / AGENTS</text>
+                  <text x="14" y="42" fill="#F8FAFC" font-family="Roboto Condensed, sans-serif" font-size="12.5" font-weight="600">AI Automation</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="hud-telemetry">
+              <div class="telemetry-row">
+                <span class="mono muted">THREAT SHIELD</span>
+                <span class="mono emerald">OWASP + CSP ACTIVE</span>
+              </div>
+              <div class="telemetry-row">
+                <span class="mono muted">AI PIPELINE</span>
+                <span class="mono cyan" id="telemetry-state">LLM + Webhook Sync</span>
+              </div>
+              <div class="telemetry-bar">
+                <div class="telemetry-fill"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Badges -->
+          <div class="floating-chip chip-top-right">
+            <span class="chip-icon">⚡</span>
+            <div>
+              <strong>Sub-Second UX</strong>
+              <small>Core Web Vitals 95+</small>
+            </div>
+          </div>
+          <div class="floating-chip chip-bottom-left">
+            <span class="chip-icon">🛡️</span>
+            <div>
+              <strong>Hardened Business Sites</strong>
+              <small>Auth • SSL • Rate Limits</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES MARQUEE -->
+    <section class="marquee-band" aria-label="Core Engineering Capabilities">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Full-Stack Web Engineering</span>
+          <span class="star">✦</span>
+          <span>AI Workflow Automation</span>
+          <span class="star">✦</span>
+          <span>Secure Business Websites</span>
+          <span class="star">✦</span>
+          <span>Custom LLM &amp; RAG Agents</span>
+          <span class="star">✦</span>
+          <span>REST &amp; GraphQL APIs</span>
+          <span class="star">✦</span>
+          <span>OWASP Security Hardening</span>
+          <span class="star">✦</span>
+          <span>Responsive Motion UI</span>
+          <span class="star">✦</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>Full-Stack Web Engineering</span>
+          <span class="star">✦</span>
+          <span>AI Workflow Automation</span>
+          <span class="star">✦</span>
+          <span>Secure Business Websites</span>
+          <span class="star">✦</span>
+          <span>Custom LLM &amp; RAG Agents</span>
+          <span class="star">✦</span>
+          <span>REST &amp; GraphQL APIs</span>
+          <span class="star">✦</span>
+          <span>OWASP Security Hardening</span>
+          <span class="star">✦</span>
+          <span>Responsive Motion UI</span>
+          <span class="star">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES BENTO GRID -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">01 / Specialized Services</span>
+          <h2>Full-Spectrum Engineering for <span class="gradient-text">Modern Businesses</span></h2>
+          <p>Backed by 4+ years of production software delivery—combining clean architecture, intelligent automation, and security-first execution.</p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card 1: Full Stack -->
+          <article class="bento-card bento-wide spotlight-card reveal" data-delay="60">
+            <div class="bento-content">
+              <div class="service-icon icon-cyan">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h3>Full Stack Web Development</h3>
+              <p>End-to-end custom web platforms built for speed, clarity, and growth. From fluid responsive interfaces and interactive motion to resilient Node/Python backends and relational/NoSQL databases.</p>
+              <ul class="feature-list">
+                <li>React, Next.js, TypeScript &amp; Modern Vanilla JS</li>
+                <li>Node.js, Express, FastAPI &amp; PostgreSQL / MongoDB</li>
+                <li>Real-time dashboards, SaaS portals &amp; payment integrations</li>
+              </ul>
+            </div>
+            <div class="bento-motion-widget" aria-hidden="true">
+              <div class="code-preview">
+                <div class="code-line"><span class="c-purple">const</span> <span class="c-cyan">architecture</span> = {</div>
+                <div class="code-line indent"><span class="c-muted">frontend:</span> <span class="c-green">'Responsive + Motion'</span>,</div>
+                <div class="code-line indent"><span class="c-muted">api:</span> <span class="c-green">'Typed REST / GraphQL'</span>,</div>
+                <div class="code-line indent"><span class="c-muted">scale:</span> <span class="c-amber">'Edge-Ready 99.9%'</span></div>
+                <div class="code-line">};</div>
+                <div class="typing-cursor"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: AI Automation -->
+          <article class="bento-card spotlight-card reveal" data-delay="140">
+            <div class="service-icon icon-violet">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M12 18v4"/><path d="M4.93 4.93l2.83 2.83"/><path d="M16.24 16.24l2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="M4.93 19.07l2.83-2.83"/><path d="M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+            <h3>AI Automation &amp; Agents</h3>
+            <p>Eliminate repetitive operational bottlenecks with custom AI pipelines, RAG knowledge assistants, and automated CRM/API workflows.</p>
+            <div class="ai-pulse-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <ul class="feature-list">
+              <li>Custom LLM chatbots &amp; lead qualification</li>
+              <li>Automated document parsing &amp; email triage</li>
+              <li>n8n, Make &amp; custom Python/Node AI agents</li>
+            </ul>
+          </article>
+
+          <!-- Card 3: Secure Business Websites -->
+          <article class="bento-card spotlight-card reveal" data-delay="200">
+            <div class="service-icon icon-emerald">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>Secure Business Websites</h3>
+            <p>High-converting corporate &amp; service websites engineered with enterprise-level security, strict headers, and rock-solid authentication.</p>
+            <div class="radar-widget" aria-hidden="true">
+              <div class="radar-ring">
+                <div class="radar-sweep"></div>
+              </div>
+              <span class="radar-label mono">SHIELD OK</span>
+            </div>
+            <ul class="feature-list">
+              <li>OWASP Top-10 mitigation &amp; strict CSP/CORS</li>
+              <li>JWT/OAuth2 auth, rate-limiting &amp; encrypted forms</li>
+              <li>Technical SEO &amp; sub-second Lighthouse speed</li>
+            </ul>
+          </article>
+
+          <!-- Card 4: Performance & API Integration -->
+          <article class="bento-card bento-wide spotlight-card reveal" data-delay="260">
+            <div class="bento-split">
+              <div>
+                <div class="service-icon icon-amber">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                </div>
+                <h3>System Modernization &amp; Cloud Ops</h3>
+                <p>Upgrade legacy business platforms into fast, secure, automated web ecosystems—with CI/CD pipelines, containerized deployments, and zero-downtime database migrations.</p>
+              </div>
+              <div class="mini-stat-cluster">
+                <div class="mini-stat">
+                  <span class="mono c-emerald">99/100</span>
+                  <small>Performance Score</small>
+                </div>
+                <div class="mini-stat">
+                  <span class="mono c-cyan">TLS 1.3</span>
+                  <small>Encrypted Transport</small>
+                </div>
+                <div class="mini-stat">
+                  <span class="mono c-violet">24/7</span>
+                  <small>Automated Workflows</small>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE ARCHITECTURE & TECH LAB -->
+    <section class="section section-alt" id="architecture">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">02 / Technical Stack &amp; Capabilities</span>
+          <h2>Battle-Tested Stack Across <span class="gradient-text">Every Layer</span></h2>
+          <p>Select a layer below to inspect the technologies and security patterns I use in production.</p>
+        </div>
+
+        <div class="lab-shell reveal" data-delay="100">
+          <div class="lab-tabs" role="tablist" aria-label="Technology Layers">
+            <button class="lab-tab active" role="tab" aria-selected="true" data-layer="frontend">
+              <span class="tab-num mono">01</span> Frontend &amp; Motion
+            </button>
+            <button class="lab-tab" role="tab" aria-selected="false" data-layer="backend">
+              <span class="tab-num mono">02</span> Backend &amp; Data
+            </button>
+            <button class="lab-tab" role="tab" aria-selected="false" data-layer="ai">
+              <span class="tab-num mono">03</span> AI Automation
+            </button>
+            <button class="lab-tab" role="tab" aria-selected="false" data-layer="security">
+              <span class="tab-num mono">04</span> Security &amp; Cloud
+            </button>
+          </div>
+
+          <div class="lab-stage">
+            <div class="lab-info" id="lab-info">
+              <!-- Populated dynamically by script.js -->
+            </div>
+            <div class="lab-pills" id="lab-pills">
+              <!-- Populated dynamically by script.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK / PORTFOLIO -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="eyebrow">03 / Selected Case Studies</span>
+            <h2>Systems Built for <span class="gradient-text">Impact &amp; Security</span></h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all">All Builds</button>
+            <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+            <button class="filter-btn" data-filter="ai">AI Automation</button>
+            <button class="filter-btn" data-filter="security">Secure Business</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card spotlight-card reveal" data-category="ai fullstack" data-project="nexusflow">
+            <div class="project-visual visual-ai">
+              <div class="visual-badge mono">AI + FULL STACK</div>
+              <svg viewBox="0 0 360 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="24" y="34" width="96" height="44" rx="10" fill="#023047" stroke="#8ECAE6" stroke-opacity="0.65"/>
+                <rect x="24" y="104" width="96" height="44" rx="10" fill="#023047" stroke="#219EBC" stroke-opacity="0.7"/>
+                <rect x="160" y="66" width="84" height="50" rx="12" fill="#012436" stroke="#FFB703" stroke-width="1.5"/>
+                <rect x="274" y="38" width="66" height="106" rx="10" fill="#023047" stroke="#FB8500" stroke-opacity="0.6"/>
+                <path d="M120 56 C140 56, 140 91, 160 91" stroke="#8ECAE6" stroke-width="2" class="flow-dash"/>
+                <path d="M120 126 C140 126, 140 91, 160 91" stroke="#219EBC" stroke-width="2" class="flow-dash"/>
+                <path d="M244 91 L274 91" stroke="#FFB703" stroke-width="2" class="flow-dash"/>
+                <circle cx="202" cy="91" r="10" fill="#FFB703" fill-opacity="0.2" stroke="#FFB703"/>
+                <text x="42" y="60" fill="#E0F2FE" font-family="JetBrains Mono, monospace" font-size="10">CRM Hooks</text>
+                <text x="42" y="130" fill="#E0F2FE" font-family="JetBrains Mono, monospace" font-size="10">Docs / PDF</text>
+                <text x="285" y="95" fill="#FFB703" font-family="JetBrains Mono, monospace" font-size="10">Actions</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag">AI Agents</span>
+                <span class="tag">Next.js</span>
+                <span class="tag">Python FastAPI</span>
+              </div>
+              <h3>NexusFlow AI Orchestrator</h3>
+              <p>Multi-agent automation hub that ingests client inquiries, queries vector knowledge bases, and automates CRM ticket resolution.</p>
+              <div class="project-footer">
+                <span class="impact mono c-emerald">↓ 68% Manual Triage</span>
+                <button class="btn-link open-project" data-project="nexusflow">Inspect System →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card spotlight-card reveal" data-category="security fullstack" data-project="aegisvault">
+            <div class="project-visual visual-security">
+              <div class="visual-badge mono">ZERO-TRUST PORTAL</div>
+              <svg viewBox="0 0 360 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="180" cy="90" r="64" stroke="#FFB703" stroke-opacity="0.26" stroke-dasharray="5 5"/>
+                <circle cx="180" cy="90" r="44" stroke="#8ECAE6" stroke-opacity="0.4"/>
+                <path d="M180 50L212 64V90C212 110 198 126 180 132C162 126 148 110 148 90V64L180 50Z" fill="#023047" stroke="#FFB703" stroke-width="2"/>
+                <path d="M168 90L176 98L194 80" stroke="#FFB703" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="26" y="72" width="76" height="36" rx="8" fill="#023047" stroke="#219EBC" stroke-opacity="0.55"/>
+                <rect x="258" y="72" width="76" height="36" rx="8" fill="#023047" stroke="#8ECAE6" stroke-opacity="0.5"/>
+                <text x="41" y="94" fill="#8ECAE6" font-family="JetBrains Mono, monospace" font-size="10">RBAC Auth</text>
+                <text x="271" y="94" fill="#FFB703" font-family="JetBrains Mono, monospace" font-size="10">AES-256</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag">Zero-Trust</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">PostgreSQL</span>
+              </div>
+              <h3>AegisVault Client Portal</h3>
+              <p>Hardened B2B financial &amp; document exchange platform featuring MFA, encrypted vault storage, audit logging, and strict CSP.</p>
+              <div class="project-footer">
+                <span class="impact mono c-cyan">A+ Security Headers</span>
+                <button class="btn-link open-project" data-project="aegisvault">Inspect System →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card spotlight-card reveal" data-category="fullstack" data-project="omnicommerce">
+            <div class="project-visual visual-fullstack">
+              <div class="visual-badge mono">HIGH-CONCURRENCY SAAS</div>
+              <svg viewBox="0 0 360 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="34" y="28" width="292" height="124" rx="12" fill="#012436" stroke="#219EBC" stroke-opacity="0.5"/>
+                <rect x="52" y="48" width="110" height="38" rx="8" fill="#023047" stroke="#8ECAE6" stroke-opacity="0.5"/>
+                <rect x="178" y="48" width="130" height="38" rx="8" fill="#023047" stroke="#FFB703" stroke-opacity="0.5"/>
+                <path d="M54 130 L94 114 L132 122 L178 98 L222 108 L268 88 L306 94" stroke="#8ECAE6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="178" cy="98" r="4" fill="#FFB703"/>
+                <circle cx="268" cy="88" r="4" fill="#FB8500"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Redis</span>
+              </div>
+              <h3>PulseScale Analytics &amp; Commerce</h3>
+              <p>Real-time multi-tenant business engine with live inventory telemetry, Stripe billing webhooks, and sub-100ms cached APIs.</p>
+              <div class="project-footer">
+                <span class="impact mono c-violet">3.4x Faster Checkout</span>
+                <button class="btn-link open-project" data-project="omnicommerce">Inspect System →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card spotlight-card reveal" data-category="security ai" data-project="vanguard">
+            <div class="project-visual visual-business">
+              <div class="visual-badge mono">SECURE BUSINESS + AI</div>
+              <svg viewBox="0 0 360 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="46" y="30" width="268" height="120" rx="14" fill="#012436" stroke="#219EBC" stroke-opacity="0.45"/>
+                <rect x="64" y="48" width="142" height="14" rx="4" fill="#8ECAE6" fill-opacity="0.32"/>
+                <rect x="64" y="72" width="110" height="10" rx="4" fill="#8ECAE6" fill-opacity="0.18"/>
+                <rect x="64" y="92" width="90" height="28" rx="8" fill="#FFB703" fill-opacity="0.22" stroke="#FFB703" stroke-opacity="0.7"/>
+                <circle cx="264" cy="90" r="30" fill="#023047" stroke="#FB8500" stroke-width="1.5"/>
+                <path d="M254 90H274M264 80V100" stroke="#FFB703" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag">Motion UI</span>
+                <span class="tag">AI Concierge</span>
+                <span class="tag">Hardened Web</span>
+              </div>
+              <h3>Vanguard Advisory Platform</h3>
+              <p>Ultra-modern corporate web presence with kinetic UI motion, an embedded AI discovery assistant, and DDoS/bot-hardened lead capture.</p>
+              <div class="project-footer">
+                <span class="impact mono c-emerald">+142% Qualified Leads</span>
+                <button class="btn-link open-project" data-project="vanguard">Inspect System →</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS & SECURITY STANDARDS -->
+    <section class="section section-alt" id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">04 / Delivery Blueprint</span>
+          <h2>How Every Build Goes From <span class="gradient-text">Concept to Hardened Launch</span></h2>
+          <p>A disciplined 4-stage engineering workflow honed over 4+ years of shipping production web platforms.</p>
+        </div>
+
+        <div class="timeline" id="process-timeline">
+          <div class="timeline-track">
+            <div class="timeline-progress" id="timeline-progress"></div>
+          </div>
+
+          <div class="timeline-step reveal" data-delay="60">
+            <div class="step-marker mono">01</div>
+            <div class="step-card">
+              <h3>Discovery &amp; Threat Modeling</h3>
+              <p>We map business KPIs, automation opportunities, user journeys, and security requirements before writing a single line of code.</p>
+            </div>
+          </div>
+
+          <div class="timeline-step reveal" data-delay="120">
+            <div class="step-marker mono">02</div>
+            <div class="step-card">
+              <h3>Motion UI &amp; System Architecture</h3>
+              <p>Responsive component systems, database schemas, API contracts, and AI prompt/agent flows designed for maintainability.</p>
+            </div>
+          </div>
+
+          <div class="timeline-step reveal" data-delay="180">
+            <div class="step-marker mono">03</div>
+            <div class="step-card">
+              <h3>Full-Stack &amp; AI Engineering</h3>
+              <p>Clean, modular implementation with automated testing, LLM tool-calling integrations, and 60fps interactive motion graphics.</p>
+            </div>
+          </div>
+
+          <div class="timeline-step reveal" data-delay="240">
+            <div class="step-marker mono">04</div>
+            <div class="step-card">
+              <h3>Security Hardening &amp; Launch</h3>
+              <p>OWASP checks, CSP/HTTPS enforcement, rate limiting, Core Web Vitals optimization, and smooth production handover.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / LAUNCHPAD -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="eyebrow">05 / Let’s Build Together</span>
+          <h2>Need a Scalable App, AI Workflow, or <span class="gradient-text">Secure Business Site?</span></h2>
+          <p class="contact-lead">
+            Tell me what you’re building. I partner with founders, agencies, and growing businesses to ship fast, secure, and visually unforgettable digital products.
+          </p>
+
+          <div class="contact-cards">
+            <div class="info-pill">
+              <span class="pill-label mono">EXPERIENCE</span>
+              <strong>4+ Years Full-Stack Production</strong>
+            </div>
+            <div class="info-pill">
+              <span class="pill-label mono">CORE FOCUS</span>
+              <strong>Web Apps • AI Automation • Security</strong>
+            </div>
+            <div class="info-pill copy-pill" id="copy-email-btn" role="button" tabindex="0" aria-label="Copy contact email">
+              <div>
+                <span class="pill-label mono">DIRECT EMAIL (CLICK TO COPY)</span>
+                <strong id="email-text">umar.hayat.dev@example.com</strong>
+              </div>
+              <span class="copy-badge mono" id="copy-status">Copy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap spotlight-card reveal" data-delay="120">
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label>What do you need built?</label>
+              <div class="scope-pills" id="scope-pills">
+                <button type="button" class="scope-pill active" data-scope="Full Stack Web App">Full Stack Web App</button>
+                <button type="button" class="scope-pill" data-scope="AI Automation">AI Automation</button>
+                <button type="button" class="scope-pill" data-scope="Secure Business Website">Secure Business Website</button>
+                <button type="button" class="scope-pill" data-scope="Full Package">Full Package</button>
+              </div>
+              <input type="hidden" id="project-scope" name="scope" value="Full Stack Web App" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="client-name">Your Name</label>
+                <input type="text" id="client-name" name="name" placeholder="e.g. Alex Mercer" required />
+              </div>
+              <div class="form-group">
+                <label for="client-email">Work Email</label>
+                <input type="email" id="client-email" name="email" placeholder="alex@company.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="project-brief">Project Brief</label>
+              <textarea id="project-brief" name="brief" rows="4" placeholder="Share your goals, timeline, or automation challenge..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full magnetic" id="submit-btn">
+              <span>Send Project Brief</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Umar Hayat</strong>
+        <span class="muted">Full Stack Developer • AI Automation • Secure Business Websites</span>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#architecture">Tech Lab</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-copy mono muted">
+        © <span id="year"></span> Umar Hayat. Crafted with precision.
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
